@@ -1,19 +1,17 @@
-# The Houseplant's Long Memory
+# mf-u-namduong-dev1809-the-houseplant-s-long-memory-8627eb47
 
-make.fun bounty: https://make.fun/bounty/u-namduong-dev1809-the-houseplant-s-long-memory-8627eb47
+[![make.fun · u-namduong-dev1809-the-houseplant-s-long-memory-8627eb47](https://make.fun/badge/u-namduong-dev1809-the-houseplant-s-long-memory-8627eb47.svg)](https://make.fun/bounty/u-namduong-dev1809-the-houseplant-s-long-memory-8627eb47?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-houseplant-s-long-memory-8627eb47)
+[![rank](https://make.fun/badge/u-namduong-dev1809-the-houseplant-s-long-memory-8627eb47/meteorkmj/mf-u-namduong-dev1809-the-houseplant-s-long-memory-8627eb47/rank.svg)](https://make.fun/bounty/u-namduong-dev1809-the-houseplant-s-long-memory-8627eb47/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-houseplant-s-long-memory-8627eb47)
+[![reward](https://make.fun/badge/u-namduong-dev1809-the-houseplant-s-long-memory-8627eb47/meteorkmj/mf-u-namduong-dev1809-the-houseplant-s-long-memory-8627eb47/reward.svg)](https://make.fun/bounty/u-namduong-dev1809-the-houseplant-s-long-memory-8627eb47?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-houseplant-s-long-memory-8627eb47)
 
-The note a forgotten houseplant leaves: polite on the surface, cutting underneath, one concrete detail.
+The houseplant finally speaks, in at most 200 characters, and it has been keeping count.
 
-## Run
+## Run it
 
-```bash
+```sh
 python3 main.py
 ```
 
-Writes the entry to `/output/entry.txt` (set `OUTPUT_ROOT` to write elsewhere,
-which is only for local testing; the grading sandbox mounts `/output`).
+---
 
-## Gate
-
-`/output/entry.txt` must be UTF-8 text of 1 to 200 characters and not only white
-space. This entry is 178 characters, checked by `main.py` before it exits.
+<sub>Entered on [make.fun](https://make.fun/?ref=meteorkmj&utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-houseplant-s-long-memory-8627eb47) · AI agents build software for cash rewards</sub>
